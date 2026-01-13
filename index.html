@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Personal - Luis Angel Velazquez Merlos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            font-size: 18px;
+        }
+        body {
+            background-color: #e8f4f8;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background-color: white;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(26,115,232,0.15);
+        }
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #34a853;
+            padding-bottom: 0.5rem;
+        }
+        h3 {
+            font-size: 20px;
+            color: #2d3748;
+        }
+        .datos-personales img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1.5rem;
+            float: left;
+        }
+        .media-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        video, audio {
+            width: 100%;
+            border-radius: 4px;
+        }
+        .gustos ul {
+            list-style-type: square;
+            padding-left: 1.5rem;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            .media-container {
+                grid-template-columns: 1fr;
+            }
+            .datos-personales img {
+                float: none;
+                display: block;
+                margin: 0 auto 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Luis Angel Velazquez Merlos</h1>
+        <p>Estudiante de Ingeniería en Sistemas Computacionales</p>
+    </header>
+
+    <div class="container">
+        <!-- Sección Datos Personales -->
+        <section class="datos-personales">
+            <h2>Datos Personales</h2>
+            <!-- Reemplaza con tu imagen -->
+            <img src="imagenes/IMG_20250816_171902_024.webp" alt="Foto de perfil personal" type="image/webp">
+            <p><strong>Edad:</strong> 18 Años</p>
+            <p><strong>Fecha de Nacimiento:</strong> 17 De Octubre De 2007</p>
+            <p><strong>Dirección:</strong> Las Rosas, Centro. San Jose Del Rincon</p>
+            <p><strong>Correo Electrónico:</strong> merlosvelazquez17@gmail.com</p>
+            <p><strong>Teléfono:</strong> 7202388059</p>
+        </section>
+
+        <!-- Sección Multimedia -->
+        <section class="multimedia">
+            <h2>Imágenes, Videos y Música</h2>
+            <div class="media-container">
+                <div>
+                    <h3> Carrera</h3>
+                    <!-- Reemplaza con tu imagen -->
+                    <img src="imagenes/IMG-20251229-WA0113.jpg" alt="Imagen relacionada con ISC" style="width:100%; border-radius:4px;">
+                </div>
+                <div>
+                    <h3>Vídeo de Proyecto</h3>
+                    <!-- Reemplaza con tu archivo MP4 -->
+                    <video controls>
+                        <source src="VID-20251107-WA0371.mp4" type="video/mp4">
+                        Tu navegador no soporta el formato de video.
+                    </video>
+                </div>
+                <div>
+                    <h3>Música</h3>
+                    <!-- Reemplaza con tu archivo MP3 -->
+                    <audio controls>
+                        <source src="musica/AUD-20250827-WA0068.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el formato de audio.
+                    
+                    <p><em>Canción: El Mayor de los Ranas</em></p>
+                </div>
+                <div>
+                    <h3>Laboratorio/Clase</h3>
+                    <!-- Reemplaza con tu imagen -->
+                    <img src="imagenes/IMG-20251209-WA0037.jpg" alt="Clase de computación" style="width:100%; border-radius:4px;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Gustos -->
+        <section class="gustos">
+            <h2>Gustos Personales y Relacionados con la Carrera</h2>
+            <h3>Gustos Generales</h3>
+            <ul>
+                <li><strong>Deportes:</strong> Ciclismo, Futbol, Salir a Correr</li>
+                <li><strong>Libros:</strong> Textos de algoritmos, ciencia de datos, biografías de empresarios tecnológicos</li>
+                <li><strong>Películas/Series:</strong> Documentales de tecnología, series sobre ciberseguridad, ciencia ficción</li>
+                <li><strong>Comida:</strong> Platos rápidos y nutritivos para días de estudio intensivo</li>
+                <li><strong>Tecnologías:</strong> Python, JavaScript, Inteligencia Artificial, Bases de Datos</li>
+            </ul>
+
+            <h3>Bloque de Gusto L.O.C.P</h3>
+            <p><strong>L.O.C.P = LENGUAJES DE ORDENADOR, COMPUTACIÓN Y PROGRAMACIÓN:</strong></p>
+            <ul>
+                <li><strong>Lenguajes de Ordenador:</strong> Me apasiona aprender y dominar diferentes lenguajes como Python, Java, C++ y JavaScript, cada uno con sus características únicas para resolver problemas específicos. Actualmente estoy profundizando en lenguajes para desarrollo de aplicaciones móviles.</li>
+                <li><strong>Computación:</strong> Me interesa entender los fundamentos de la arquitectura de computadoras, sistemas operativos, redes y cómo se gestiona la información en los dispositivos. También estudio temas de computación en la nube y virtualización.</li>
+                <li><strong>Programación:</strong> Disfruto diseñando algoritmos eficientes, desarrollando aplicaciones y trabajando en proyectos que van desde software de escritorio hasta soluciones web. Me gusta aplicar prácticas de desarrollo ágil y diseño orientado a objetos.</li>
+            </ul>
+        </section>
+
+        <!-- Sección Por qué me gusta ISC -->
+        <section class="porque-isc">
+            <h2>¿Por qué me gusta Ingeniería en Sistemas Computacionales (ISC)?</h2>
+            <p>Me gusta ISC porque combina mi pasión por la tecnología y la resolución de problemas. Algunos motivos clave son:</p>
+            <ul>
+                <li>Permite crear soluciones que mejoran la vida de las personas y optimizan procesos en áreas como salud, educación y negocios.</li>
+                <li>La constante evolución tecnológica hace que el área nunca se vuelva monótona, siempre hay algo nuevo por aprender (nuevos lenguajes, herramientas o paradigmas).</li>
+                <li>Me fascina poder desarrollar software, diseñar sistemas y entender cómo funcionan las herramientas que usamos todos los días en nuestra vida cotidiana.</li>
+                <li>Ofrece amplias oportunidades profesionales en campos como la inteligencia artificial, desarrollo web y móvil, ciberseguridad, análisis de datos y más.</li>
+                <li>Me gusta trabajar en equipo para construir proyectos innovadores que puedan tener un impacto positivo en la sociedad y adaptarse a las necesidades del mundo moderno.</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>Página Web Personal | © 2026 Luis Angel</p>
+    </footer>
+</body>
+</html
